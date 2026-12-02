@@ -1,0 +1,35 @@
+# Bytecode dan cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Distribusi / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Tes dan coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Konfigurasi lokal
+.env
+
+# Editor dan OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
